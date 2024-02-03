@@ -1,3 +1,5 @@
+## Adding Custom Effects
+
 1. You will need to add the `CustomEffectsTemplate.cs` to the root game object containing your effects in the EFT-SDK
    - You should match your game object hierarchy and scripts/components to how BSG handles their respective assets
    - Do *NOT* add BSG's `Effects.cs` script/component to the root game object in your bundle
