@@ -7,7 +7,7 @@
    - `m_Namespace = "CustomAssetImporter.Templates"`
    - `m_AssemblyName = "Arys-CustomAssetImporter.dll"`
    - This is an example of what it should look like after the above changes:
-![ModifyEffectsBundle](README_Images/ModifyEffectsBundle.png)
+![ModifyEffectsBundle](https://github.com/Nympfonic/CustomAssetImporter/assets/29689804/32367ced-2723-4142-a348-317af53a808b)
 1. Place your effects bundle in this folder directory when you are packaging your mod: `BepInEx/plugins/Arys-CustomAssetImporter/assets/effects/`
 1. If everything has been done correctly, the custom effect name can then be referenced by other mods including server mods
    - For example, say a new explosion effect was added via this framework with the Name `rpg_explosion`
