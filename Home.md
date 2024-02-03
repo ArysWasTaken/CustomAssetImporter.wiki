@@ -6,4 +6,4 @@ The templates will be located in the `AssetImporter/Templates` folder in this Gi
 
 Please *only* download the templates; the rest of the project is intended as a client mod framework which all users, including players, will need to install to make use of these custom assets.
 
-[Adding Custom Effects](https://github.com/Nympfonic/CustomAssetImporter/wiki/Adding-Custom-Effects)
+[Custom Effects](https://github.com/Nympfonic/CustomAssetImporter/wiki/Custom-Effects)
