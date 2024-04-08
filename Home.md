@@ -1,4 +1,4 @@
-## Instructions for Modders
+##### Instructions for Modders
 
 You will need to add the corresponding template script/component for whatever type of asset you want to add into the game.
 
